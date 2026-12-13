@@ -43,6 +43,8 @@ Speed on our machine (RTX 5060 8 GB, 31.8 GB RAM, Turbo 8 steps, 768², without 
 
 ## Downloads (release assets)
 
+From [Releases](https://github.com/helgard-orlm/qwen4-qwen-image-bridge/releases/latest), with `SHA256SUMS`:
+
 - `qwen4_qwen-image21_open.pt`: the published adapter (open data only).
 - `stats_open_total.pt`: the summed statistics of all open chunks the adapter was fitted from. Add your own chunk to it and refit in seconds, without re-encoding our ~9 400 texts.
 
@@ -104,7 +106,7 @@ The words of the 8 control prompts (cube, sphere, kite, bakery, newspaper, duck,
 
 - Text-to-image only. Prompts longer than ~2000 tokens, and images as input, are not handled.
 - Pairs of tokens are matched by identical byte spans. A few tokens where the two tokenizers split text differently are skipped in training (mostly Cyrillic).
-- The visual checks were done on one seed. R² is not image quality.
+- The visual checks were done on one seed. R² is not image quality. With the published open adapter, the sign test (Turbo, seed 665) reads "KITE BAKEEY". One letter is still wrong, so long exact text is the weak spot.
 - One Qwen4 quant and one Qwen3-VL checkpoint. Another quant probably needs its own fit (the sums make that cheap).
 
 ## Licenses
