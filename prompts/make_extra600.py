@@ -1,4 +1,4 @@
-# #669 pilot: broad-vocabulary prompts for the Qwen4->Qwen-Image adapter. Test-set words (cube, sphere, KITE, BAKERY,
+# pilot: broad-vocabulary prompts for the Qwen4->Qwen-Image adapter. Test-set words (cube, sphere, KITE, BAKERY,
 # newspaper, duck, bathtub, wizard) are excluded on purpose so the 8 control prompts stay a fair held-out check.
 import random, json
 random.seed(669)

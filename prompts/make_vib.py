@@ -1,4 +1,4 @@
-# #669 «вибростол» (one concept from several sides) vs «разброс» (many concepts once), SAME text budget (400 each).
+# "vibration" (one concept from several sides) vs "spread" (many concepts once), SAME text budget (400 each).
 # Concepts are fresh nouns absent from every earlier training text. Test contexts use templates never seen in training.
 import json, random
 random.seed(6692)

@@ -1,4 +1,4 @@
-# #669 broad open prompt set (for a public adapter): every prompt is generated here from our own word lists, no user prompts.
+# broad open prompt set (for a public adapter): every prompt is generated here from our own word lists, no user prompts.
 # Words of the 8 control prompts (cube, sphere, kite, bakery, newspaper, duck, bathtub, wizard, circus) are left out on purpose.
 # usage: make_broad.py OUT.json N_TRAIN N_VAL SEED
 import random, json, sys
